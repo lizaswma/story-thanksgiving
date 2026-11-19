@@ -249,7 +249,8 @@ becomes a cross-fade onto the tree).
 
 ## 8. Navigation & UX
 
-Identical to books 1–2 — large left/right arrows + swipe, no auto-advance, subtle
+Same as books 1–2 except **no swipe** — large left/right arrows only (swipe turned
+pages by accident while she was tapping interactive elements), no auto-advance, subtle
 progress dots, narration auto-plays on page turn and replays on tap, global mute, small
 gear-icon parent menu (language / mute / restart), series-branded title card. See
 [story-halloween PRD §7](../story-halloween/PRD.md).
